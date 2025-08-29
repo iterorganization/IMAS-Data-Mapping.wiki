@@ -1,5 +1,3 @@
-# Welcome to the IMAS-Data-Mapping regular meeting page!
-
 _This page replaces the password-protected page at [https://imas.iter.org](https://confluence.iter.org/spaces/IMP/pages/590664819/Experimental+data+mapping+coordination+meeting)._
  
 You will find here general information and notes from our monthly update meetings.
