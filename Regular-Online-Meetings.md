@@ -1,4 +1,4 @@
-# Notes for the meeting on 17 September 2025 (9:00-9:50 CEST)
+# 2025-09-17
 
 ## Quick overview of the GitHub [repository](https://github.com/iterorganization/IMAS-Data-Mapping)
 * A few PR require work before merging.
