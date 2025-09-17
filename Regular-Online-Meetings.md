@@ -1,1 +1,0 @@
-🏗️ We will host here notes from our online meetings.
