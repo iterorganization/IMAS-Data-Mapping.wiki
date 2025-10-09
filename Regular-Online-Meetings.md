@@ -11,7 +11,7 @@
 * Advise to use [issues](https://github.com/iterorganization/IMAS-Data-Mapping/issues) in this github repo to keep track of potential issues and fixes
 
 ## Update from EUROfusion / DMP
-* During the general assembly, EF agreed to have IO releasing key software with their GIP as LGPL (imas-core, idstools, access-layer APIs)
+* During the general assembly, EF agreed to have IO releasing key software that include their BIP under LGPL (imas-core, idstools, access-layer APIs)
    * ets-core is already released under EUPL (could be extended to a more permissive one if needed)
    * preparation work had started for imas-core, towards a distribution package made available in PyPI that contains both HDF5 and UDA backend (Linux, only HDF5 in Windows package for the moment, and none with MDSplus which has difficulties building and at runtime)
 * DMP (Data Management Plan) hope to pursue scenario D with a few full discharges mapped and made available, and open-access data is expected (after embargo period) for both WEST and TCV. The timescale for this project is 2 years, but it will benefit extra fundings.
