@@ -10,3 +10,5 @@ You can find general information, files and notes from our monthly update meetin
 
 
 ### :alarm_clock: Date of next meeting: **12 November 2025, at 9:00 CET**
+
+### 📆 Data-mapping [workshop](https://github.com/iterorganization/IMAS-Data-Mapping/wiki/Data%E2%80%90Mapping-Hands%E2%80%90On-Workshop-2026) on 17-19 March 2026 
