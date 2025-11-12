@@ -5,6 +5,8 @@
 * [IDStools](https://github.com/iterorganization/IDStools) is available and being finalize, [IMAS-Core](https://github.com/iterorganization/IMAS-Core) will follow in coming days
 * [IMAS-Data-Dictionary](https://github.com/iterorganization/IMAS-Data-Dictionary) release 4.1.0 is in its [final PR](https://github.com/iterorganization/IMAS-Data-Dictionary/pull/164)
 * [IMAS-Python](https://github.com/iterorganization/IMAS-Python) release 2.0.2 will follow shortly after the DD 4.1.0 release
+<img width="1905" height="1013" alt="image" src="https://github.com/user-attachments/assets/e91071d9-66e7-4bf8-b617-e9cf3ecd09ee" />
+
 
 ## Data Mapping 
 * Update on DMP project with limited/best effort in the coming two years due to budget cuts from EUROfusion
