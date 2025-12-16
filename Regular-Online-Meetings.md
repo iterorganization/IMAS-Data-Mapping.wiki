@@ -1,3 +1,26 @@
+# 2025-12-11
+
+## IMAS news
+* As announced in ITER's [newsline](https://www.iter.org/node/20687/release-imas-infrastructure-and-physics-models-open-source), several new software and applications have been made available under an open source license
+  * [IMAS-Core](https://github.com/iterorganization/IMAS-Core), [IMAS-Fortran](https://github.com/iterorganization/IMAS-Fortran), [IMAS-Cpp](https://github.com/iterorganization/IMAS-Cpp), [IMAS-Matlab](https://github.com/iterorganization/IMAS-Matlab), [IMAS-Java](https://github.com/iterorganization/IMAS-Java), [IDStools](https://github.com/iterorganization/IDStools), [GGD](https://github.com/iterorganization/GGD)
+  * [DINA-IMAS](https://github.com/iterorganization/DINA-IMAS), [SOLPS-ITER](https://github.com/iterorganization/SOLPS-ITER) (with [B2.5](https://github.com/iterorganization/B2.5), [EIRENE](https://github.com/iterorganization/EIRENE), [CARRE](https://github.com/iterorganization/CARRE),[DivGeo](https://github.com/iterorganization/DivGeo), [MSCL](https://github.com/iterorganization/MSCL), [GR](https://github.com/iterorganization/GR-Software), [AMNS-ADAS](https://github.com/iterorganization/AMNS-ADAS), [SOLPS-GUI](https://github.com/iterorganization/SOLPS-GUI)), [HCD-WF](https://github.com/iterorganization/HCD-WF)
+* Latest releases available on PyPI: [imas-data-dictionary/4.1.0](https://pypi.org/project/imas-data-dictionary/4.1.0/), [imas-core/5.3.3](https://pypi.org/project/imas-core/5.5.3/), [imas-python/2.1.0](https://pypi.org/project/imas-python/2.1.0.post1/) and [imas-idstools/2.4.0](https://pypi.org/project/imas-idstools/2.4.0/)  
+
+## Presentation on ongoing GA data mapping activity by [@AreWeDreaming](https://github.com/AreWeDreaming)
+[IMAS_composer.pdf](https://github.com/user-attachments/files/24188152/IMAS_composer.pdf)
+* Using [Awkard Array](https://awkward-array.org/doc/main/) improves performance for using nested arrays, e.g. speeds up mapping equilibrium IDS compared to OMAS (50s -> 5s)
+* Currently GA is sticking to DD=3.41.0, the documentation is now available for this [version on readthedocs](https://imas-data-dictionary.readthedocs.io/en/3.41.0-post/)
+* OMAS does not store IDS in IMAS-compatible HDF5/MDS+ files, but [FUSE](https://github.com/ProjectTorreyPines/IMASdd.jl) can read OMAS and write IMAS 
+* [IMAS-Composer](https://github.com/GA-FDP/imas_composer) is being develop (with Claude.ai) to replace OMAS data mapping 
+  * Mapping is directly coded in Python, no mapping dictionary/textual description 
+  * Targeting in-memory data-mapping 
+  * Could look synergies with IMAS-Python to allow storing mapped data in compatible IMAS file format
+
+## Preparing the Data Mapping Workshop
+* Over the course of the coming 2-3 months, we are going to prepare content/ideas/plans to back up the various topical tracks of the workshop, check for instance https://github.com/iterorganization/IMAS-Data-Mapping/issues/14 and use the `workshop-2026` [milestone](https://github.com/iterorganization/IMAS-Data-Mapping/milestone/1) to flag further issues/discussions. 
+
+
+
 # 2025-11-12
 
 ## IMAS news
