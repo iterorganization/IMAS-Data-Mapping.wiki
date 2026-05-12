@@ -5,7 +5,7 @@ We had the pleasure to welcome around 30 participants for this first workshop. D
 The agenda, information and presentations can be found on INDICO at [https://indico.iter.org/e/imas-data-mapping-2026](https://indico.iter.org/e/imas-data-mapping-2026). 
 
 We thank all participants for your interest, enthusiasm and commitment towards IMAS, and we hope to see you soon for another event!
-<img width="1886" height="769" alt="image" src="https://github.com/user-attachments/assets/024af40b-1fc6-45b2-8848-08f5f221cdbf" />
+<img width="900" height="365" alt="image" src="https://github.com/user-attachments/assets/024af40b-1fc6-45b2-8848-08f5f221cdbf" />
 
 
 
