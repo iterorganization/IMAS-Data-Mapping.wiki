@@ -1,3 +1,16 @@
+# 2025-05-13
+
+## Discussions on remote data access
+* A prototype IMAS-Core backend based on gRPC was created by @adam-parker1, early tests show similar perf compared to UDA backend, which is not entirely a surprise if reading IDS data field by field (pattern from the Access-Layer HLIs). Note that this may still have added-value if it allows to rely on a more standard software which is better maintained (but we need to take into account that UDA allows for various options and features).
+
+* @DavidPCoster mentioned that EUROfusion Long Term Storage Facility is investigating the use of S3, shown great performance for entire dataset migration. While this still requires local data access via Access-Layer, it was said that performance of local access is usually sufficient, and that S3 API could be used directly to get further.
+* @Simon-McIntosh emphasizes that the access pattern currently followed by AL HLIs is the main driving factor for poor performance, so alternate routes (netCDF, Zarr, etc...) shall be explored. He also mentioned https://virtualizarr.readthedocs.io/en/stable/ that could have the potential to bridge both cloud-ready data format and virtual data mapping. While this could be explored this summer by an intern student at IO, we would benefit from having feedback and first return from experience from @NathanCummings who may look at it for FAIR-MAST.
+
+## Other topics
+* @adam-parker1 asked about the status and plans for transp2imas scripts which can be used to map some processed data (`core-profiles`, `core-transport`) from experiments on which TRANSP is applied (work done in the context of EUROfusion DMP). The repository is not open, and the script is not updated recently. Adam has a few updates locally that could be contributed and benefit others. @olivhoenen will contact @pankin to inquire about the repository.
+
+
+
 # 2025-12-11
 
 ## IMAS news
