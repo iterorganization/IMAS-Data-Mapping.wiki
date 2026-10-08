@@ -9,6 +9,6 @@ You can find general information, files and notes from our monthly update meetin
 > You can also follow this public IMAS [google calendar](https://calendar.google.com/calendar/u/0?cid=OTdlNmU3MTE1MDU2MjBmNGRlNjFjNWVmMDNkNGQzNTlmNTJlN2E3NGY1NDI2NTM1OTIxMTQyYTUyN2IwMzg0N0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t), or chat with us on the [#data-mapping channel on imasusers Slack](https://join.slack.com/t/imasusers/shared_invite/zt-1c25gg4d1-rpiKnfQjIVBTBrAn37x~yA).
 
 
-### :alarm_clock: Date of next meeting: **16 September 2026, at 9:00 CEST**
+### :alarm_clock: Date of next meeting: **8 October 2026, at 17:00 CEST**
 
 ### 📆 Data-mapping [workshop](https://github.com/iterorganization/IMAS-Data-Mapping/wiki/Data%E2%80%90Mapping-Hands%E2%80%90On-Workshop-2026) on 16-20 March 2026 
