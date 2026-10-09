@@ -1,3 +1,40 @@
+# 2026-10-08
+
+## Mapping with (lib)tokamap
+* @olivhoenen mentioned that ongoing activity for mapping JT-60SA looks at using libtokamap + imas-plugin in a UDA server
+* @adam-parker1 explained that the secondary mapping plugin now delegates nearly all JSON handling to libtokamak and is maintained in the same repository (https://github.com/ukaea/mapping-plugin/tree/feature/lightweight_plugin_remove_fluff)
+* @olivhoenen reported that users were having difficulty installing the IMAS plugin because the core library could not be found (configuration), possibly because the plugin was still linked against it. Adam said the mapping-only configuration was intended to work without compiling IMAS core into the plugin and that the relevant code should be conditionally protected; --> to check that install was done with `-DNO_IMAS` on sites that do not need to read IMAS data on the server side
+* Containerized Stack: @adam-parker1 offered a Dockerfile that builds the complete stack and allows different mapping experiments to be loaded as needed
+* Coordination Meetings: @olivhoenen will contact IMAS team at JT-60SA to see if it is possible to involve directly @adam-parker1 in next progress meetings
+
+## JET data mapping 
+* @adam-parker1 clarified the distinction between normal mapping-stack access and direct MDSPlus access, then reported progress toward EUROFusion authentication (KeyCloack under test) and JET mapped-data availability
+	Access Credentials: Hoenen asked whether a JDC account required an MDS Plus security key for data-mapping work. Adam explained that the normal mapping stack uses an Uniserver to access MDS Plus on the user's behalf, whereas directly retrieving data from MDS Plus requires an MDS Plus SSH key. Hoenen confirmed that the key is therefore needed for direct access rather than for ordinary mapped-data access.
+	MDS Plus Data Source: Adam described an MDS Plus data source in the mapping stack that uses mapping files and calls MDS Plus, in contrast to a UDA source that retrieves mass-storage data through UDA.
+	EuroFusion Authentication: Adam reported that they, Jonathan, and Steven were working on EuroFusion Keycloak access and expected the authentication setup for JET mapping to become available soon. This would allow EuroFusion users to request mapped data for arbitrary shots.
+* Mapped IDS Coverage: @adam-parker1 gave a list of mapped IDS (substantial improvements, but not yet complete) including `magnetics`, `iron_core`, `wall`, `equilibrium`, `thomson_scattering`, and `MSE`; `core_profiles` and `core_sources` are not yet available because of unresolved issues with the transp2ids tool (DD version and COCOS convention, legacy AL-Python, etc...)
+* As potential test application, imas-efit is now able to read and take into account `iron_core`, and this was demonstrated on WEST pulses as confirmed by @paulotex (with some convergence issues being investigated)
+
+## IMAS Validator  
+* @DavidPCoster presented `imas_validator` results on ETS-PAF, TRView, and readAUG data, identifying data-production issues and validator rules that needed correction; but also helping to fix various inconsistencies and issues in the data (error_* with negative value, non-strictly increasing time array, missing `source` in `summary` IDS, etc... but also helping fixing issues due to the use of the wrong diagnostic signal when several flavors were available), confirming the utility of the tool
+* systematic issue in GGD array length validation rule (if applied to IDSs that have non-allocated GGD structures), need to tweak relative tolerance of some rules due to use of constants with lesser precision (but commonly approximated in many codes)
+* @DavidPCoster also mentioned a possible false positive in pf_active tests --> to be reproduced and investigated 
+* @olivhoenen encouraged @DavidPCoster to submit his fixes to rules as pull requests upstream, also mentioned that he is trying to get @fleuryl-ai to also contribute back fixes in other rules (NaNs handling to avoid false positives) as well as the possible addition to helper scripts as being developed for large scale use of imas_validator on WEST campaigns (cf. slides and presentation in this EUROfusion [webinar](https://indico.euro-fusion.org/event/4168/)) 
+* @adam-parker1 asked that a rule to verify COCOS convention consistency in mapped IDS, agreed by others to be a priority if not available locally at WEST (https://github.com/iterorganization/IMAS-Validator/issues/5), and @DavidPCoster to release a new version that fix the compatibilty with IMAS-Python (fix is in develop but not tagged yet, so not in PyPI)
+* Additional Checks: @olivhoenen asked participants to open concise issues for other checks that would materially help data mapping
+
+## Data Mapping Workshop Planning: 
+* the best week seems to be the week of March 15
+* @olivhoenen proposed a narrower scope, hands-on focus for the next data-mapping workshop, focusing on data checks, training on few core tools (mapping and verification) and ITER application validation
+* @DavidPCoster	said the DMP effort is collecting one or two shots from each European device, with data initially intended for testing and potentially becoming open access later. They noted that the data need not provide complete physics content because it is primarily being used to exercise ETS, Jintrac, and related workflows
+* @DavidPCoster reported coordination around the IMAS DD3-to-DD4 transition, with a target of completing major work around the middle of the following year while encouraging teams to start earlier. They are already producing DMP data in both versions (AUG), and effort is ongoing to attempt migration of HFPS 
+* All noted the need to gather knowledge base / cheat sheet on the 3.42 -> 4.1 migration use case. Knowledge graph from @Simon-Mcintosh could be a good starting point, and was the main source of information for an IO intern this summer to draft a new middleware on top of IMAS-Core to allow on-the-fly conversion from all IMAS-language APIs and not only IMAS-Python
+
+## Upcoming Software Releases: 
+* next foreseen IMAS software releases (coming ~month): IMAS-Validator, IBEX (0.4), and the IMAS-Data-Dictionary (4.2). Possibly SimDB 1.0 later this year.
+
+
+
 # 2026-05-13
 
 ## Discussions on remote data access
