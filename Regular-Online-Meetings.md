@@ -7,6 +7,7 @@
 ## Mapping workshop 
 * At IO on 16-19 March 2027
 * Meeting's page is online and open for registration [here](https://indico.iter.org/e/imas-data-mapping-2027), register before 24 January 2027 
+* Resources from past meetings are now assets of this repo and available at [https://iterorganization.github.io/IMAS-Data-Mapping/](https://iterorganization.github.io/IMAS-Data-Mapping/)
 
 ## Mapping of JET data
 * Project starting 1-year project on Jan 2027 at EUROfusion: using AI/LLM and establishing reusable workflows/methods that can be applied to other devices
