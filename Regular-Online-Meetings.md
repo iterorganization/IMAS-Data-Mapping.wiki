@@ -1,3 +1,29 @@
+# 2026-12-10
+
+## IT systems access
+* 2FA necessary since December 3 (more info for SDCC access is available [here](https://confluence.iter.org/spaces/SDCC/pages/692828718/HPC+-+Access), same 2FA also applies to git repositories in ITER's Bitbucket)
+* Home folders permissions are now restricted and (more info [here](https://confluence.iter.org/spaces/SDCC/pages/1027531368/HPC+-+Security)) 
+
+## Mapping workshop 
+* At IO on 16-19 March 2027
+* Meeting's page is online and open for registration [here](https://indico.iter.org/e/imas-data-mapping-2027), register before 24 January 2027 
+
+## Mapping of JET data
+* Project starting 1-year project on Jan 2027 at EUROfusion: using AI/LLM and establishing reusable workflows/methods that can be applied to other devices
+
+## IMAS-Core i/o
+* @DavidPCoster showed current blocking issues while reading very large edge* datasets with >10k slices (too slow and OOM)
+* Some issues were fixed already in [PR#109](https://github.com/iterorganization/IMAS-Core/pull/109) and [PR#112](https://github.com/iterorganization/IMAS-Core/pull/112)
+* Can be tested by `module load IMAS-Python/2.3.1-intel-2025b IMAS-Core/5.7.4-intel-2025b`
+
+## Mapping of legacy ITPA databases
+* Work started by @fionncur during a summer internship --> [https://github.com/iterorganization/ITPA-IMAS-Migration](https://github.com/iterorganization/ITPA-IMAS-Migration)
+* Available online at [https://itpea-db.iter.org/](https://itpea-db.iter.org/), presented at ITPA-CC this week and plan to be made fully open in the beginning of 2027
+* Further work is expected, expanding to more legacy DBs (0D disruption DB, ...) and improving user API and perf
+* Par mentioned that contact with A. Pau shall be made to ensure there is no overlap with ongoing EF activities on databases
+ 
+
+
 # 2026-10-08
 
 ## Mapping with (lib)tokamap
