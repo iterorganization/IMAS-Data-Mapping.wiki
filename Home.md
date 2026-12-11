@@ -11,4 +11,5 @@ You can find general information, files and notes from our monthly update meetin
 
 ### :alarm_clock: Date of next meeting: **13 January 2027, at 9:00 CET**
 
-### 📆 Data-mapping [workshop](https://github.com/iterorganization/IMAS-Data-Mapping/wiki/Data%E2%80%90Mapping-Hands%E2%80%90On-Workshop-2026) on 16-20 March 2026 
+### 📆 Next Data Mapping Workshop announcement: it will be hosted at the ITER Organization from 16-19 March 2027 (+ 15th as optional warm-up), registration is open on [INDICO](https://indico.iter.org/e/imas-data-mapping-2027) (contact us if you need the pass) until 24 January 2027. 
+
